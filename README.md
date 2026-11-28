@@ -11,7 +11,7 @@
 
 ## About Me
 
-I'm a CCNA-certified IT graduate moving into Security Operations. I learn by doing, mostly through SIEM labs, endpoint forensics and threat detection investigations on TryHackMe and LetsDefend, and I write up what I find. I'm targeting entry-level SOC Analyst (Tier 1) roles.
+I'm a CCNA, CICSA, and CSA certified IT graduate moving into Security Operations. I learn by doing, mostly through SIEM labs, endpoint forensics and threat detection investigations on TryHackMe and LetsDefend, and I write up what I find. I'm targeting entry-level SOC Analyst (Tier 1) roles.
 
 ## Certifications
 
