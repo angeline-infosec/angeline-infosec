@@ -49,6 +49,7 @@ Active on TryHackMe and LetsDefend. Targeting entry-level SOC Analyst (Tier 1) r
 |---|---|---|
 | CISCO CCNA | BlueShell Technologies | ✅ Certified |
 | CICSA | RedTeam Hacker Academy | ✅ Certified |
+| CSA | The Cyber Ledger | ✅ Certified |
 | Certified SOC Analyst (CSA v2) | EC-Council | 🔄 In Progress |
 | ISC2 Certified in Cybersecurity (CC) | ISC2 | 🔄 In Progress |
 
@@ -110,8 +111,3 @@ Designed and configured a segmented enterprise network with VLAN isolation, inte
 * Strengthening Linux fundamentals and log analysis workflows
 * Working on SOC projects
 
-## Let's Connect
-
-* 💼 [Email](mailto:angiemarie4628@gmail.com)
-  
-* 📧 [LinkedIn](https://www.linkedin.com/in/angeline-marietta-charley/)
