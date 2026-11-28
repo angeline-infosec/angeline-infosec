@@ -1,113 +1,61 @@
-## Hi there, I'm Angeline 👋🏻
-### Kerala, India · CCNA Certified · CICSA Certified · SOC Analyst
+<div align="center">
 
+# Hi there, I'm Angeline 👋🏻
 
-<a href="https://www.linkedin.com/in/angeline-marietta-charley/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:angiemarie@gmail.com">
-  <img src="https://img.shields.io/badge/-Email-D14836?&style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+**Aspiring SOC Analyst · Kerala, India**
 
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://www.linkedin.com/in/angeline-marietta-charley/)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angiemarie4628@gmail.com)
+
+</div>
 
 ## About Me
 
-I'm a CCNA-certified IT graduate transitioning into Security Operations. Building hands-on experience across SIEM deployment, endpoint forensics, and threat detection through structured lab work and platform-based investigations.
+I'm a CCNA-certified IT graduate moving into Security Operations. I learn by doing, mostly through SIEM labs, endpoint forensics and threat detection investigations on TryHackMe and LetsDefend, and I write up what I find. I'm targeting entry-level SOC Analyst (Tier 1) roles.
 
-Actively pursuing EC-Council CSA v2 and ISC2 CC certifications.
+## Certifications
 
-Active on TryHackMe and LetsDefend. Targeting entry-level SOC Analyst (Tier 1) roles.
+CCNA · CICSA · Certified SOC Analyst (TCL Academy) · Certified Anti-phishing Specialist (TCL Academy)
 
+In progress: EC-Council CSA v2 · ISC2 CC
 
-## Skills
-🌐 Networking:
-- IP Addressing & Subnetting
-- Routing & Switching
-- VLAN Configuration
-- DHCP, DNS, NAT
-- TCP/IP & OSI Model
-- Network Troubleshooting
+## Tools
 
-🔐 Cybersecurity Fundamentals:
-- Security monitoring & event correlation
-- Log analysis & alert investigation
-- Basic incident detection & escalation workflows
-- Basic Threat Intelligence
-- Vulnerability scanning fundamentals
+**SIEM and monitoring**
 
-## Tools & Technologies
+![Wazuh](https://img.shields.io/badge/WAZUH-2d333b?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/SPLUNK-2d333b?style=for-the-badge&logo=splunk&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT&CK-2d333b?style=for-the-badge)
 
-| Domain                        | Tools |
-|--------------------------------|-------|
-| Network Traffic Analysis       | Wireshark, Nmap |
-| Network Simulation             | Packet Tracer |
-| Web Application Security       | Burp Suite |
-| Exploitation & Testing         | Metasploit |
-| Security Monitoring & SIEM     | Splunk, Wazuh |
-| Operating Systems              | Windows, Linux |
+**Network analysis**
 
-## Certifications & Training
+![Wireshark](https://img.shields.io/badge/WIRESHARK-2d333b?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/NMAP-2d333b?style=for-the-badge)
+![Packet Tracer](https://img.shields.io/badge/PACKET_TRACER-2d333b?style=for-the-badge)
 
-| Certification | Issuer | Status |
-|---|---|---|
-| CISCO CCNA | BlueShell Technologies | ✅ Certified |
-| CICSA | RedTeam Hacker Academy | ✅ Certified |
-| CSA | The Cyber Ledger | ✅ Certified |
-| Certified SOC Analyst (CSA v2) | EC-Council | 🔄 In Progress |
-| ISC2 Certified in Cybersecurity (CC) | ISC2 | 🔄 In Progress |
+**Offensive and password tools**
 
-## Featured Projects
+![Burp Suite](https://img.shields.io/badge/BURP_SUITE-2d333b?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/METASPLOIT-2d333b?style=for-the-badge)
+![Gobuster](https://img.shields.io/badge/GOBUSTER-2d333b?style=for-the-badge)
+![Hashcat](https://img.shields.io/badge/HASHCAT-2d333b?style=for-the-badge)
+![John the Ripper](https://img.shields.io/badge/JOHN_THE_RIPPER-2d333b?style=for-the-badge)
 
-### 🔵 SOC Analyst Lab Portfolio
+**Operating systems**
 
-TryHackMe · EDR Investigation · Windows Forensics · MITRE ATT&CK
+![Windows](https://img.shields.io/badge/WINDOWS-2d333b?style=for-the-badge)
+![Linux](https://img.shields.io/badge/LINUX-2d333b?style=for-the-badge&logo=linux&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/KALI_LINUX-2d333b?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-Hands-on SOC investigations documented in structured analyst report format (Who / What / When / Where / Why), covering endpoint telemetry analysis, Windows event log forensics, and attack chain reconstruction.
+**Practice platforms**
 
-Investigations completed:
+![TryHackMe](https://img.shields.io/badge/TRYHACKME-2d333b?style=for-the-badge)
+![LetsDefend](https://img.shields.io/badge/LETSDEFEND-2d333b?style=for-the-badge)
+![CyberDefenders](https://img.shields.io/badge/CYBERDEFENDERS-2d333b?style=for-the-badge)
+![HackTheBox](https://img.shields.io/badge/HACKTHEBOX-2d333b?style=for-the-badge)
 
-* Introduction to EDR - Process tree analysis, multi-alert triage, behavioral detection using CrowdStrike Falcon simulation
+<div align="center">
 
-* Investigating Windows - Compromised Windows Server forensic investigation: credential dumping (Mimikatz), C2 identification (76.32.97.132), persistence via scheduled task (nc.ps1), web shell discovery, MITRE ATT&CK mapping
+[![GitHub Streak](https://streak-stats.demolab.com/?user=angeline-infosec&theme=dark)](https://github.com/denvercoder1/github-readme-streak-stats)
 
-Key skills demonstrated: Alert triage · Event Log analysis (4624/4672) · Persistence detection · IOC extraction · MITRE ATT&CK mapping
-
-<a href="https://github.com/angeline-infosec/SOC-Analyst-Lab-Portfolio">View Repository</a>
-
-### 🟠 Wazuh SIEM Deployment & Log Monitoring Lab
-
-Wazuh 4.x · VirtualBox · Kali Linux · Log Ingestion
-
-Deployed a functional SIEM environment using Wazuh OVA and configured a Kali Linux agent for real-time log forwarding. Verified end-to-end pipeline from agent to indexer to dashboard.
-
-Setup: Kali Linux Agent → Wazuh Manager → Wazuh Indexer + Dashboard
-
-Validated: Agent-Manager communication · Log ingestion · Event indexing & searchability
-
-Events captured: User login activity (successful & failed) · Command execution logs · System-level security events
-
-<a href="https://github.com/angeline-infosec/Wazuh-SIEM-Lab">View Repository</a>
-
-### 🔴 TryHackMe Walkthroughs - Offensive Perspective
-
-PCAP Analysis · Exploitation · Privilege Escalation
-
-Walkthroughs of TryHackMe rooms approached from an attacker's perspective - understanding offensive techniques to strengthen defensive detection skills.
-
-h4cked - FTP brute-force analysis via PCAP, PHP reverse shell deployment, privilege escalation, rootkit identification
-
-More rooms in progress: LazyAdmin, TakeOver
-
-<a href="https://github.com/angeline-infosec/Tryhackme-Walkthroughs">View Repository</a>
-
-### 🟢 Enterprise Network Simulation — CCNA Lab
-
-Cisco Packet Tracer · VLANs · Routing & Switching · Network Segmentation
-
-Designed and configured a segmented enterprise network with VLAN isolation, inter-VLAN routing, DHCP, and NAT - completed as part of CCNA preparation.
-
-## Current Focus
-
-* Completing EC-Council CSA v2 (SOC operations, detection workflows)
-* Expanding SOC Analyst Lab Portfolio with additional TryHackMe and LetsDefend investigations
-* Deepening Wazuh lab with simulated attack scenarios and custom detection rules
-* Strengthening Linux fundamentals and log analysis workflows
-* Working on SOC projects
-
+</div>
