@@ -15,7 +15,7 @@ I'm a CCNA-certified IT graduate moving into Security Operations. I learn by doi
 
 ## Certifications
 
-CCNA · CICSA · Certified SOC Analyst (TCL Academy) · Certified Anti-phishing Specialist (TCL Academy)
+CCNA · CICSA · Certified SOC Analyst (TCL Academy) ·
 
 In progress: EC-Council CSA v2 · ISC2 CC
 
@@ -25,12 +25,26 @@ In progress: EC-Council CSA v2 · ISC2 CC
 
 ![Wazuh](https://img.shields.io/badge/WAZUH-2d333b?style=for-the-badge)
 ![Splunk](https://img.shields.io/badge/SPLUNK-2d333b?style=for-the-badge&logo=splunk&logoColor=white)
+![OSSIM](https://img.shields.io/badge/OSSIM-2d333b?style=for-the-badge)
+![Sysmon](https://img.shields.io/badge/SYSMON-2d333b?style=for-the-badge)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT&CK-2d333b?style=for-the-badge)
 
-**Network analysis**
+**Endpoint security**
+
+![Microsoft Defender for Endpoint](https://img.shields.io/badge/MICROSOFT_DEFENDER_FOR_ENDPOINT-2d333b?style=for-the-badge)
+
+**Threat intelligence and analysis**
+
+![VirusTotal](https://img.shields.io/badge/VIRUSTOTAL-2d333b?style=for-the-badge)
+![Shodan](https://img.shields.io/badge/SHODAN-2d333b?style=for-the-badge)
+![OTX AlienVault](https://img.shields.io/badge/OTX_ALIENVAULT-2d333b?style=for-the-badge)
+![CyberChef](https://img.shields.io/badge/CYBERCHEF-2d333b?style=for-the-badge)
+
+**Network analysis and scanning**
 
 ![Wireshark](https://img.shields.io/badge/WIRESHARK-2d333b?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/NMAP-2d333b?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/NESSUS-2d333b?style=for-the-badge)
 ![Packet Tracer](https://img.shields.io/badge/PACKET_TRACER-2d333b?style=for-the-badge)
 
 **Offensive and password tools**
